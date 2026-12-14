@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ask guide",
+    "description": "Injects a short pre-action checklist after each user message so the model decides whether the request is clear enough to start; when key details are missing it asks through the built-in ask_user_question card (timeout suggested: 7200 s) instead of guessing. No custom UI and no extra model calls."
+  }
+}

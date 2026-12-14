@@ -1,0 +1,48 @@
+{
+  "name": "dsh-ask-guide",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "提问引导（注入版）— 在每条用户消息后注入流程检查提示，让模型判断是否先用 ask_user_question 确认需求 / Inject a pre-action check so the model asks before it guesses.",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "prompt.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node tests/mock.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "ask",
+    "clarification",
+    "prompt"
+  ],
+  "license": "MIT",
+  "author": "Esdux",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Esdux/dsh-ask-guide.git"
+  },
+  "homepage": "https://github.com/Esdux/dsh-ask-guide",
+  "bugs": "https://github.com/Esdux/dsh-ask-guide/issues",
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0"
+  }
+}
